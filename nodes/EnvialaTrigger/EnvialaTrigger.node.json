@@ -1,0 +1,18 @@
+{
+	"node": "n8n-nodes-enviala.envialaTrigger",
+	"nodeVersion": "1.0",
+	"codexVersion": "1.0",
+	"categories": ["Sales"],
+	"resources": {
+		"credentialDocumentation": [
+			{
+				"url": "https://github.com/kevisk82013-arch/n8n-nodes-enviala?tab=readme-ov-file#credentials"
+			}
+		],
+		"primaryDocumentation": [
+			{
+				"url": "https://github.com/kevisk82013-arch/n8n-nodes-enviala?tab=readme-ov-file"
+			}
+		]
+	}
+}

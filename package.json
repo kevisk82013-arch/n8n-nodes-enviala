@@ -1,0 +1,62 @@
+{
+	"name": "n8n-nodes-enviala",
+	"version": "0.1.0",
+	"description": "n8n nodes for envíala: create cash-on-delivery shipments with Colombian carriers, quote, track, resolve delivery issues and react to shipment events.",
+	"license": "MIT",
+	"homepage": "https://www.enviala.co/docs",
+	"keywords": [
+		"n8n-community-node-package",
+		"n8n",
+		"enviala",
+		"envíala",
+		"shipping",
+		"logistics",
+		"cash on delivery",
+		"contra entrega",
+		"colombia",
+		"coordinadora",
+		"envia"
+	],
+	"author": {
+		"name": "envíala",
+		"email": "integraciones@enviala.co"
+	},
+	"repository": {
+		"type": "git",
+		"url": "https://github.com/kevisk82013-arch/n8n-nodes-enviala.git"
+	},
+	"scripts": {
+		"build": "n8n-node build",
+		"build:watch": "tsc --watch",
+		"dev": "n8n-node dev",
+		"lint": "n8n-node lint",
+		"lint:fix": "n8n-node lint --fix",
+		"test": "node --test test/unit.test.js",
+		"release": "n8n-node release",
+		"prepublishOnly": "n8n-node prerelease"
+	},
+	"files": [
+		"dist"
+	],
+	"n8n": {
+		"n8nNodesApiVersion": 1,
+		"strict": true,
+		"credentials": [
+			"dist/credentials/EnvialaApi.credentials.js"
+		],
+		"nodes": [
+			"dist/nodes/Enviala/Enviala.node.js",
+			"dist/nodes/EnvialaTrigger/EnvialaTrigger.node.js"
+		]
+	},
+	"devDependencies": {
+		"@n8n/node-cli": "*",
+		"eslint": "9.39.4",
+		"prettier": "3.8.3",
+		"release-it": "20.2.0",
+		"typescript": "5.9.3"
+	},
+	"peerDependencies": {
+		"n8n-workflow": "*"
+	}
+}
